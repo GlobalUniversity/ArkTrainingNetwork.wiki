@@ -7,3 +7,4 @@ Building Courses
 * [Syllabus](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-syllabus)
 * [Modules](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Module-Training)
 * [Test Module](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-Test-module)
+* [Brackets Use for Multiple Test Questions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/AIKEN-form-for-test-questions-using-Brackets)
