@@ -15,3 +15,5 @@ Branch Functions
 * [Styles](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-style-function)
 * [Landing Page Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Landing-page-builder)
 * [URL Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/URL-Builder)
+
+Other
