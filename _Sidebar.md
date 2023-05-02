@@ -18,3 +18,4 @@ Branch Functions
 
 Other
 * [Permissions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Permissions)
+* [Overview of User Tag Function](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-User-Tag-Function)
