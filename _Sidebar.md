@@ -17,3 +17,4 @@ Branch Functions
 * [URL Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/URL-Builder)
 
 Other
+* [Permissions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Permissions)
