@@ -8,6 +8,7 @@ Building Courses
 * [Modules](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Module-Training)
 * [Test Module](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-Test-module)
 * [Brackets Use for Multiple Test Questions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/AIKEN-form-for-test-questions-using-Brackets)
+* [Objectives Use](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Objective-use)
 
 Branch Functions
 * [Categories](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-categories-to-sort)
