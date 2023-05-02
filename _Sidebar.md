@@ -4,4 +4,4 @@ Getting Started
 * [Forgot Password](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Forgot-password-function)
 
 Building Courses
-* 
+* [Course Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Course-Builder)
