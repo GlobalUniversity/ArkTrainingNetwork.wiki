@@ -13,3 +13,4 @@ Branch Functions
 * [Categories](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-categories-to-sort)
 * [Styles](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-style-function)
 * [Landing Page Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Landing-page-builder)
+* [URL Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/URL-Builder)
