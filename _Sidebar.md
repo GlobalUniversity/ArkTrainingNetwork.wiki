@@ -1,4 +1,7 @@
-Getting Started* 
+Getting Started
 
 * [Log In and Create Account](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Log-on-and-Create-Account-with-Custom-Forms)
 * [Forgot Password](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Forgot-password-function)
+
+Building Courses
+* 
