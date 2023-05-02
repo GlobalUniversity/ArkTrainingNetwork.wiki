@@ -1,3 +1,3 @@
-Getting Started
+Getting Started* 
 
-https://github.com/GlobalUniversity/ArkTrainingNetwork.wiki.git
+[Log In and Create Account](https://github.com/GlobalUniversity/ArkTrainingNetwork.wiki.git)
