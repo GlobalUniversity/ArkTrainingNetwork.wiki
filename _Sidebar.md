@@ -1,8 +1,8 @@
 * Getting Started
-
 * [Log In and Create Account](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Log-on-and-Create-Account-with-Custom-Forms)
 * [Forgot Password](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Forgot-password-function)
 
 Building Courses
 * [Course Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Course-Builder)
 * [Syllabus](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-syllabus)
+* [Modules](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Module-Training)
