@@ -6,3 +6,4 @@ Building Courses
 * [Course Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Course-Builder)
 * [Syllabus](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-syllabus)
 * [Modules](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Module-Training)
+* [Test Module](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-Test-module)
