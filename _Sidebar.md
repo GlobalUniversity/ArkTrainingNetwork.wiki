@@ -18,7 +18,7 @@ Branch Functions
 * [URL Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/URL-Builder)
 
 Student Information System
-* [Dashboard](
+* [Dashboard](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/SIS-Dashboard)
 
 Other
 * [Permissions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Permissions)
