@@ -20,6 +20,7 @@ Branch Functions
 Student Information System
 * [Dashboard](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/SIS-Dashboard)
 * [Assignments](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/SIS-Assignments)
+
 Other
 * [Permissions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Permissions)
 * [Overview of User Tag Function](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-User-Tag-Function)
