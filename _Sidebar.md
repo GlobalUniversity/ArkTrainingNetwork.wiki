@@ -17,6 +17,9 @@ Branch Functions
 * [Landing Page Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Landing-page-builder)
 * [URL Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/URL-Builder)
 
+Student Information System
+* [Dashboard](
+
 Other
 * [Permissions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Permissions)
 * [Overview of User Tag Function](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-User-Tag-Function)
