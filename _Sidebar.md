@@ -2,7 +2,7 @@
 * [Log In and Create Account](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Log-on-and-Create-Account-with-Custom-Forms)
 * [Forgot Password](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Forgot-password-function)
 * [Multi-Factor Verification](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Multi-Factor-Verification)
-* [How to change roles](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-change-roles})
+* [How to change roles](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-change-roles)
 
 * Building Courses
 * [Course Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Course-Builder)
