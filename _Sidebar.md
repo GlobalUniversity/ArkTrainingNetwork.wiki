@@ -12,12 +12,13 @@
 * [Brackets Use for Multiple Test Questions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/AIKEN-form-for-test-questions-using-Brackets)
 * [Objectives Use](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Objective-use)
 * [Form Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-form-builder)
-* [How to build a marketplace](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-build-a-marketplace)
+
 Branch Functions
 * [Categories](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-categories-to-sort)
 * [Styles](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-style-function)
 * [Landing Page Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Landing-page-builder)
 * [URL Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/URL-Builder)
+* [How to build a marketplace](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-build-a-marketplace)
 
 Student Information System
 * [Dashboard](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/SIS-Dashboard)
