@@ -12,7 +12,7 @@
 * [Brackets Use for Multiple Test Questions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/AIKEN-form-for-test-questions-using-Brackets)
 * [Objectives Use](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Objective-use)
 * [Form Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-form-builder)
-
+* [How to build a marketplace](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-build-a-marketplace)
 Branch Functions
 * [Categories](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-categories-to-sort)
 * [Styles](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-style-function)
