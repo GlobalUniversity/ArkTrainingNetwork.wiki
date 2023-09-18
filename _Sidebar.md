@@ -12,6 +12,7 @@
 * [Brackets Use for Multiple Test Questions](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/AIKEN-form-for-test-questions-using-Brackets)
 * [Objectives Use](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/Objective-use)
 * [Form Builder](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-the-form-builder)
+* [Publishing courses](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-publish-a-course)
 
 Branch Functions
 * [Categories](https://github.com/GlobalUniversity/ArkTrainingNetwork/wiki/How-to-use-categories-to-sort)
